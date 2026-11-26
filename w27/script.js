@@ -1,122 +1,119 @@
-// function to show/hide agendas on click
-function collapse(id) {
-    let week = document.getElementById(id);
-    if (jsQ) {
-        if (week.style.display == "block") {
-            week.style.display = "none"
-        } else {
-            week.style.display = "block"
-        }
-    } else {
-        week.style.display = "block"
-    }
-}
-
-
-///////////////////////////////////////////////////
-
-
-// state variables
-htmlQ = true;
-cssQ = true;
-jsQ = true;
-
-
-// collect all inner text to display when HTML is off
 let contentDiv = document.getElementById("content");
 let elements = contentDiv.getElementsByTagName("*");
+let textDiv = document.getElementById("text");
 let text = "";
 for (let i = 0; i < elements.length; i++) {
 	text = text + elements[i].innerText;
 };
-let textDiv = document.getElementById("text")
-textDiv.innerText = text;
 
-
-// functions to toggle HTML, CSS, and JS
-function toggleHTML() {
+htmlQ = true;
+function htmlToggle() {
     htmlQ = !htmlQ;
+    button("html", htmlQ);
     if (htmlQ) {
+        textDiv.innerHTML = "";
         contentDiv.style.display = "block";
-        textDiv.style.display = "none"
     } else {
+        textDiv.innerHTML = text;
         contentDiv.style.display = "none";
-        textDiv.style.display = "block";
-    };
-    buttonColor("html", htmlQ)
+    }
 }
 
-function toggleCSS() {
+cssQ = true;
+function cssToggle() {
     cssQ = !cssQ;
-    let link = document.getElementById("csslink");
+    button("css", cssQ);
     if (cssQ) {
-        link.href = "styles.css"
+        let head = document.getElementsByTagName("head")[0];
+        head.innerHTML += "<link rel='stylesheet' href='styles.css' id='csslink'></link>";
     } else {
-        link.href = ""
-    };
-    buttonColor("css", cssQ)
+        document.getElementById('csslink').remove();
+    }
 }
 
-function toggleJS() {
+jsQ = true;
+function jsToggle() {
     jsQ = !jsQ;
-    ["w1", "w2", "w3", "w4", "w5"].map(e => collapse(e));
-    buttonColor("js", jsQ);
-    stars()
+    button("js", jsQ);
+    matrix();
+    let alldata = document.getElementsByClassName("data");
+    for (let i = 0; i < alldata.length; i++) {
+        let data = alldata[i];
+        if (jsQ) {
+            data.style.display = "none";
+        } else {
+            data.style.display = "block";
+        }
+    }
 }
 
-
-// function to toggle color of button based on state variables
-function buttonColor(id, bool) {
+function button(id, bool) {
     let b = document.getElementById(id);
     if (bool) {
-        b.style.backgroundColor = "darksalmon"
+        b.style = "background-color: limegreen";
     } else {
-        b.style.backgroundColor = "slategray"
+        b.style = "background-color: gray"
+    }
+}
+
+function collapse(id, forceQ) {
+    let data = document.getElementById(id);
+    let disp = data.style.display;
+    if (forceQ) {
+        data.style.display = "block"
+    } else if (jsQ) {
+        if (disp == "block") {
+            data.style.display = "none"
+        } else {
+            data.style.display = "block"
+        }
     }
 }
 
 
-///////////////////////////////////////////////////
+let m = 0;
 
-
-// function to place/remove random stars
-let numStars = 100;
-function stars() {
-    if (jsQ) {
-        for (let i = 0; i < numStars; i++) {
-            let x = Math.random() * 2 * window.screen.width/2;
-            let y = Math.random() * window.screen.height;
-            let s = document.createElement("h2");
-            s.innerText = "★";
-            s.className = "star";
-            s.style = "position: fixed; left: " + x + "px; top: " + y + "px; z-index: -1; opacity: 0.75; color: " + randomColor();
-            setTimeout(() => {
-                if (jsQ) { document.body.appendChild(s) }
-            }, i * 800);
-        }
+function matrix() {
+    if(jsQ) {
+        setTimeout(
+            function() {
+                let screenWidth = window.screen.width;
+                let colWidth = screenWidth/50;
+                for (let i = 0; i < screenWidth; i += colWidth) {
+                    let c = document.createElement("div");
+                    c.className = "c";
+                    c.innerHTML = randomString();
+                    c.style = "position: fixed; left: " + i + "px; top: 0; z-index: -1; max-width: 10px; word-wrap: break-word; font-family: monospace; background: #111; color: " + randomColor();
+                    document.body.appendChild(c)
+                }
+                m++;
+                if (m < 10) {
+                matrix();
+                }
+            },
+            100
+        )
     } else {
-        let stars = document.getElementsByClassName("star");
-        let len = stars.length;
+        let cols = document.getElementsByClassName("c");
+        let len = cols.length;
         for (let i = len - 1; i >= 0; i--) {
-            let s = stars[i];
+            let s = cols[i];
             s.remove()
         }
+        m = 0;
     }
+}
+
+function randomString() {
+    let res = "";
+    let len = 20 + Math.random() * 80;
+    for (let i = 0; i < len; i++) {
+        res += String.fromCharCode(Math.random() * 128);
+    }
+    return res
 }
 
 function randomColor() {
-    let colors = ["darksalmon", "palevioletred", "goldenrod", "plum", "burlywood", "moccasin"];
+    let colors = ["green", "limegreen", "lime", "darkgreen", "darkslategray"];
     return colors[Math.floor(Math.random() * colors.length)]
-}
-
-
-///////////////////////////////////////////////////
-
-
-// function to pick random order for final crit
-function pickOrder(roster) {
-    let res = roster.sort(
-        function(a, b) {return 0.5 - Math.random()}
-    );
-    document.getElementById('critOrder').innerText = res.join(", ");
 }

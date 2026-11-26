@@ -1,48 +1,45 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-	<title>Intro to Computation -- Wintersession 2027</title>
-	<link rel="icon" href="star.ico">
-	<link rel="stylesheet" href="styles.css" id="csslink"></link>
-
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Cousine:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to Computation -- Wintersession 2027</title>
+    <link rel="icon" href="images/risd_ascii_binary.ico">
+    <link rel="stylesheet" href="styles.css" id="csslink">
 </head>
 <body>
+    <div class="buttons">
+        <button onclick="htmlToggle()" id="html">HTML</button>
+        <button onclick="cssToggle()" id="css">CSS</button>
+        <button onclick="jsToggle()" id="js">JS</button>
+        <a href="https://github.com/atorresen/itc">code</a>
+    </div>
 
-	<div>
-		<button id="html" onclick="toggleHTML()">HTML</button>
-		<button id="css" onclick="toggleCSS()">CSS</button>
-		<button id="js" onclick="toggleJS()">JS</button>
-		<a href="https://github.com/atorresen/itc">code</a>
-	</div>
+    <div id="content">
+        <img src="images/risd_ascii_binary.png" alt="The binary representations of the ASCII encodings for the letters RISD">
+        <h1>Intro to Computation</h1>
+        <h2>Winter 2027</h2>
+        <h4>Rhode Island School of Design</h4>
+        <h4>Chase Center Room 504</h4>
+        <h4>8am-1pm</h4>
+        <h4>
+            <a href="#1/11" onclick="collapse('w1',true)">1/11</a>,
+			<a href="#1/12" onclick="collapse('w1',true)">1/12</a>,
+			<a href="#1/13" onclick="collapse('w1',true)">1/13</a>, 
+            <a href="#1/19" onclick="collapse('w2',true)">1/19</a>,
+			<a href="#1/25" onclick="collapse('w3',true)">1/25</a>, 
+            <a href="#1/26" onclick="collapse('w3',true)">1/26</a>,
+			<a href="#1/27" onclick="collapse('w3',true)">1/27</a>,
+            <a href="#2/1" onclick="collapse('w4',true)">2/1</a>,
+			<a href="#2/2" onclick="collapse('w4',true)">2/2</a>,
+            <a href="#2/8" onclick="collapse('w5',true)">2/8</a>,
+			<a href="#2/9" onclick="collapse('w5',true)">2/9</a>,
+			<a href="#2/10" onclick="collapse('w5',true)">2/10</a>
+        </h4>
 
-	<div id="content">
-		<h1>Intro to Computation</h1>
-		<h4>Wintersession 2027</h4>
-
-		<section>
-			<ul>
-				<li><b>location:</b> Chase Center Room 504</li>
-				<li><b>time:</b> 8am-1pm</li>
-				<li><b>dates:</b>
-					<a href="#1/11">1/11</a>, <a href="#1/12">1/12</a>, <a href="#1/13">1/13</a>, 
-					<a href="#1/19">1/19</a>, <a href="#1/25">1/25</a>, 
-					<a href="#1/26">1/26</a>, <a href="#1/27">1/27</a>,
-					<a href="#2/1">2/1</a>, <a href="#2/2">2/2</a>,
-					<a href="#2/8">2/8</a>, <a href="#2/9">2/9</a>, <a href="#2/10">2/10</a>
-				</li>
-				<li><b>instructor:</b> AnneMarie Torresen (<a href="mailto:atorre04@risd.edu">atorre04@risd.edu</a>)</li>
-			</ul>
-		</section>
-
-		<hr>
-
-		<section>
-			<h2>links</h2>
+        <hr>
+        
+        <section>
 			<ul>
 				<li><a href="">syllabus</a></li>
 				<li><a href="../tutorials/html.html">tutorials</a></li>
@@ -51,8 +48,8 @@
 		</section>
 
 		<hr>
-
-		<section>
+        
+        <section>
 			<h2>schedule</h2>
 
 			<p class="note">
@@ -73,8 +70,8 @@
 			<br>
 
 			<div id="week1" class="week">
-				<h3 onclick="collapse('w1')">week 1 - web art (HTML & CSS)</h3>
-				<div class="agenda" id="w1">
+				<h3 class="heading" onclick="collapse('w1')">week 1 - web art (HTML & CSS)</h3>
+				<div class="data" id="w1">
 					<h4 id="1/11">Monday, Jan 11</h4>
 					<ul>
 						<li>
@@ -127,8 +124,8 @@
 			</div>
 
 			<div id="week2" class="week">
-				<h3 onclick="collapse('w2')">week 2 - algorithmic thinking</h3>
-				<div class="agenda" id="w2">
+				<h3 class="heading" onclick="collapse('w2')">week 2 - algorithmic thinking</h3>
+				<div class="data" id="w2">
 					<h4 id="1/19">Tuesday, Jan 19</h4>
 					<ul>
 						<li>discuss: <a href="https://mtchl.net/assets/LEON_a_00533-McCormack.web_.pdf">10 Questions Conerning Generative Computer Art</a></li>
@@ -146,8 +143,8 @@
 			</div>
 
 			<div id="week3" class="week">
-				<h3 onclick="collapse('w3')">week 3 - generative art (p5.js)</h3>
-				<div class="agenda" id="w3">
+				<h3 class="heading" onclick="collapse('w3')">week 3 - generative art (p5.js)</h3>
+				<div class="data" id="w3">
 					<h4 id="1/25">Monday, Jan 25</h4>
 					<ul>
 						<li><a href="../tutorials/loops.html">advanced coding structures</a></li>
@@ -189,8 +186,8 @@
 			</div>
 
 			<div id="week4" class="week">
-				<h3 onclick="collapse('w4')">week 4 - software art (JavaScript)</h3>
-				<div class="agenda" id="w4">
+				<h3 class="heading" onclick="collapse('w4')">week 4 - software art (JavaScript)</h3>
+				<div class="data" id="w4">
 					<h4 id="2/1">Monday, Feb 1</h4>
 					<ul>
 						<li><a href="../tutorials/details.html">details</a></li>
@@ -217,8 +214,8 @@
 			</div>
 
 			<div id="week5" class="week">
-				<h3 onclick="collapse('w5')">week 5 - final project</h3>
-				<div class="agenda" id="w5">
+				<h3 class="heading" onclick="collapse('w5')">week 5 - final project</h3>
+				<div class="data" id="w5">
 					<h4 id="2/8">Monday, Feb 8</h4>
 					<ul>
 						<li>studio: final projects</li>
@@ -262,70 +259,67 @@
 		<hr>
 
 		<section id="calendar">
-			<h2>calendar</h2>
-			<table>
-				<tr>
-					<th>M 1/11</th><th>T 1/12</th><th>W 1/13</th>
-				</tr>
-				<tr>
-					<td>
-						HTML/CSS
-					</td>
-					<td>
-						HTML/CSS
-					</td>
-					<td>
-						<span class="due">due: web art</span>
-					</td>
-				</tr>
-				<tr>
-					<th>M 1/18</th><th>T 1/19</th><th>W 1/20</th>
-				</tr>
-				<tr>
-					<td class="noclass">no class</td>
-					<td>
-						p5.js
-					</td>
-					<td class="noclass">no class</td>
-				</tr>
-				<tr>
-					<th>M 1/25</th><th>T 1/26</th><th>W 1/27</th>
-				</tr>
-				<tr>
-					<td>
-						p5.js
-					</td>
-					<td>
-						<span class="due">due: generative art</span>
-					</td>
-					<td>
-						JavaScript
-					</td>
-				</tr>
-				<tr>
-					<th>M 2/1</th><th>T 2/2</th><th>W 2/3</th>
-				</tr>
-				<tr>
-					<td>JavaScript</td>
-					<td><span class="due">due: software art</span></td>
-					<td class="noclass">no class</td>
-				</tr>
-				<tr>
-					<th>M 2/8</th><th>T 2/9</th><th>W 2/10</th>
-				</tr>
-				<tr>
-					<td>final project</td>
-					<td><span class="due">final crit</span></td>
-					<td><span class="due">due: final documentation</span></td>
-				</tr>
-			</table>
+        <h2>calendar</h2>
+        <table>
+            <tr>
+                <th>M 1/11</th><th>T 1/12</th><th>W 1/13</th>
+            </tr>
+            <tr>
+                <td>
+                    HTML/CSS
+                </td>
+                <td>
+                    HTML/CSS
+                </td>
+                <td>
+                    <span class="due">due: web art</span>
+                </td>
+            </tr>
+            <tr>
+                <th>M 1/18</th><th>T 1/19</th><th>W 1/20</th>
+            </tr>
+            <tr>
+                <td class="noclass">no class</td>
+                <td>
+                    p5.js
+                </td>
+                <td class="noclass">no class</td>
+            </tr>
+            <tr>
+                <th>M 1/25</th><th>T 1/26</th><th>W 1/27</th>
+            </tr>
+            <tr>
+                <td>
+                    p5.js
+                </td>
+                <td>
+                    <span class="due">due: generative art</span>
+                </td>
+                <td>
+                    JavaScript
+                </td>
+            </tr>
+            <tr>
+                <th>M 2/1</th><th>T 2/2</th><th>W 2/3</th>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td><span class="due">due: software art</span></td>
+                <td class="noclass">no class</td>
+            </tr>
+            <tr>
+                <th>M 2/8</th><th>T 2/9</th><th>W 2/10</th>
+            </tr>
+            <tr>
+                <td>final project</td>
+                <td><span class="due">final crit</span></td>
+                <td><span class="due">due: final documentation</span></td>
+            </tr>
+        </table>
 		</section>
-
 		<br>
 	</div>
-	<div id="text" class="textDiv"></div>
-
-	<script src="script.js"></script>
-
+    <div id="text"></div>
+    <script src="script.js"></script>
 </body>
 </html>

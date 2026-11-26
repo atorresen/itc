@@ -1,76 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intro to Computation</title>
-    <link rel="icon" href="images/risd_ascii_binary.ico">
-    <link rel="stylesheet" href="styles.css" id="csslink">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+	<title>Intro to Computation -- Spring 2027</title>
+	<link rel="icon" href="star.ico">
+	<link rel="stylesheet" href="styles.css" id="csslink"></link>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cousine:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="buttons">
-        <button onclick="htmlToggle()" id="html">HTML</button>
-        <button onclick="cssToggle()" id="css">CSS</button>
-        <button onclick="jsToggle()" id="js">JS</button>
-        <a href="https://github.com/atorresen/itc">code</a>
-    </div>
 
-    <div id="content">
-        <img src="images/risd_ascii_binary.png" alt="The binary representations of the ASCII encodings for the letters RISD">
-        <h1>Intro to Computation</h1>
-        <h2>Spring 2027</h2>
-        <h4>Rhode Island School of Design</h4>
-        <h4>Thursdays ▪ 8am-1pm ▪ CIT 305</h4>
-        <hr>
-        <h2>requirements</h2>
+	<div>
+		<button id="html" onclick="toggleHTML()">HTML</button>
+		<button id="css" onclick="toggleCSS()">CSS</button>
+		<button id="js" onclick="toggleJS()">JS</button>
+		<a href="https://github.com/atorresen/itc">code</a>
+	</div>
+
+	<div id="content">
+		<h1>Intro to Computation</h1>
+        <h4>Spring 2027 ★ Rhode Island School of Design</h4>
+
         <ul>
-            <li class="info-li">view course materials and submit projects on <a href="https://www.are.na/annemarie-torresen-agoteiut4fk/intro-to-computation-spring-2027">Are.na</a></li>
-                <li class="info-li">bring a laptop and earbuds/headphones to class every day</li>
-                <li class="info-li">communicate proactively (email AnneMarie at <a href="mailto:atorre04@risd.edu">atorre04@risd.edu</a>)</li>
+            <li><b>location:</b> CIT 305</li>
+            <li><b>time:</b> Thursdays, 8am-1pm</li>
+            <li><b>instructor:</b> AnneMarie Torresen (<a href="mailto:atorre04@risd.edu">atorre04@risd.edu</a>)</li>
         </ul>
-        <table>
-            <tr>
-                <th rowspan="2">process <span class="percent">50%</span></th>
-                <td>participation <span class="percent">25%</span></td>
-                <td colspan="2">discussions, exercises, critique, collaboration</td>
-            </tr>
-            <tr>
-                <td>research <span class="percent">25%</span></td>
-                <td colspan="2">document on Are.na</td>
-            </tr>
-            <tr>
-                <th rowspan="5">product <span class="percent">50%</span></th>
-                <td rowspan="4">intermediate projects <span class="percent">30%</span></td>
-                        <tr>
-                            <td>web art  <span class="percent">10%</span></td>
-                            <td>due week 3</td>
-                        </tr>
-                        <tr>
-                            <td>generative art  <span class="percent">10%</span></td>
-                            <td>due week 6</td>
-                        </tr>
-                        <tr>
-                            <td>software art  <span class="percent">10%</span></td>
-                            <td>due week 9</td>
-                        </tr>
-            </tr>
-            <tr>
-                <td>final project  <span class="percent">20%</span></td>
-                <td>+ artist statement</td>
-                <td>due week 12</td>
-            </tr>
-                    </table>
-                </td>
-            </tr>
-        </table>
-        <ul>
-            <li class="percent">see the <a href="https://docs.google.com/document/d/1bLog1A1ckg3veWU9WYo_Q0XNLGHA5UVUYmQFo9kGhTg/edit?usp=drive_link">syllabus</a> for more details</li>
-        </ul>
-        <hr>
-        <h2>schedule</h2>
+
+		<hr>
+
+		<section>
+		<ul>
+			<li><a href="https://www.are.na/annemarie-torresen-agoteiut4fk/intro-to-computation-spring-2027">Are.na</a></li>
+            <li><a href="https://docs.google.com/document/d/1bLog1A1ckg3veWU9WYo_Q0XNLGHA5UVUYmQFo9kGhTg/edit?usp=drive_link">syllabus</a></li>
+		</ul>
+		</section>
+
+		<hr>
+
+		<section>
+		<h2>schedule</h2>
+		<p class="note">
+			These plans are subject to change throughout the course. Return to this page to see the most up-to-date schedule.
+		</p>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-1')">week 1</h3>
-            <div class="data" id="week-1">
+            <h3 class="heading" onclick="collapse('w1')">week 1</h3>
+            <div class="data" id="w1">
                 <ul>
                     <li>introductions</li>
                     <li>course overview</li>
@@ -86,8 +64,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-2')">week 2</h3>
-            <div class="data" id="week-2">
+            <h3 class="heading" onclick="collapse('w2')">week 2</h3>
+            <div class="data" id="w2">
                 <ul>
                     <li>discuss: <em>A Handmade Web</em></li>
                     <li>HTML/CSS</li>
@@ -99,9 +77,9 @@
                 </ul>
             </div>
         </div>
-        <div class="webgen">
-            <h3 class="heading" onclick="collapse('week-3')">week 3</h3>
-            <div class="data" id="week-3">
+        <div class="week">
+            <h3 class="heading" onclick="collapse('w3')">week 3</h3>
+            <div class="data" id="w3">
                 <ul>
                     <li>critique: web art</li>
                     <li>conditional design activity</li>
@@ -116,8 +94,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-4')">week 4</h3>
-            <div class="data" id="week-4">
+            <h3 class="heading" onclick="collapse('w4')">week 4</h3>
+            <div class="data" id="w4">
                 <ul>
                     <li>discuss: <em>What is Code?</em></li>
                     <li><a href="https://www.are.na/block/51163347">10 Questions Concerning Generative Computer Art</a></li>
@@ -131,9 +109,9 @@
                 </ul>
             </div>
         </div>
-        <div class="gen">
-            <h3 class="heading" onclick="collapse('week-5')">week 5</h3>
-            <div class="data" id="week-5">
+        <div class="week">
+            <h3 class="heading" onclick="collapse('w5')">week 5</h3>
+            <div class="data" id="w5">
                 <ul>
                     <li>discuss: Vera Molnar</li>
                     <li>advanced coding structures in p5.js</li>
@@ -146,8 +124,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-6')">week 6</h3>
-            <div class="data" id="week-6">
+            <h3 class="heading" onclick="collapse('w6')">week 6</h3>
+            <div class="data" id="w6">
                 <ul>
                     <li>critique: generative art</li>
                     <li><a href="../tutorials/javascript.html">JavaScript/DOM</a></li>
@@ -160,8 +138,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-7')">week 7</h3>
-            <div class="data" id="week-7">
+            <h3 class="heading" onclick="collapse('w7')">week 7</h3>
+            <div class="data" id="w7">
                 <ul>
                     <li>discuss: <em>Code as performatieve speech act</em></li>
                     <li>APIs</li>
@@ -173,8 +151,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-8')">week 8</h3>
-            <div class="data" id="week-8">
+            <h3 class="heading" onclick="collapse('w8')">week 8</h3>
+            <div class="data" id="w8">
                 <ul>
                     <li>software topics TBD based on student interest</li>
                 </ul>
@@ -185,8 +163,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-9')">week 9</h3>
-            <div class="data" id="week-9">
+            <h3 class="heading" onclick="collapse('w9')">week 9</h3>
+            <div class="data" id="w9">
                 <ul>
                     <li>critique: software art</li>
                     <li>final project research</li>
@@ -199,8 +177,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-10')">week 10</h3>
-            <div class="data" id="week-10">
+            <h3 class="heading" onclick="collapse('w10')">week 10</h3>
+            <div class="data" id="w10">
                 <ul>
                     <li>final project studio time</li>
                     <li>one-on-one meetings</li>
@@ -212,8 +190,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-11')">week 11</h3>
-            <div class="data" id="week-11">
+            <h3 class="heading" onclick="collapse('w11')">week 11</h3>
+            <div class="data" id="w11">
                 <ul>
                     <li>critique: final project</li>
                 </ul>
@@ -224,8 +202,8 @@
             </div>
         </div>
         <div class="week">
-            <h3 class="heading" onclick="collapse('week-12')">week 12</h3>
-            <div class="data" id="week-12">
+            <h3 class="heading" onclick="collapse('w12')">week 12</h3>
+            <div class="data" id="w12">
                 <ul>
                     <li>final project presentations</li>
                 </ul>
@@ -236,7 +214,7 @@
             </div>
         </div>
     </div>
-    <div id="text"></div>
-    <script src="script.js"></script>
+	<div id="text" class="textDiv"></div>
+	<script src="script.js"></script>
 </body>
 </html>

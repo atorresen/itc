@@ -1,121 +1,140 @@
-:root {
-    --background: black;
-    --text: ghostwhite;
-    --heading: palevioletred;
-    --link: darksalmon;
-    --dark: midnightblue;
-    --accent: slategray;
-    --gray: #333;
+body {
+    background-color: #111;
+    color: antiquewhite;
+    font-family: monospace;
+    font-size: 1rem;
+    margin: 0 auto;
+    max-width: 900px;
+    width: 95%
 }
 
-body {
-    background-color: var(--background);
-    color: var(--text);
-    font-family: "Cousine", monospace;
-    font-size: 1rem;
-    max-width: 900px;
-    margin: 10px auto;
-    padding: 20px;
+body * {
+    border-radius: 2px;
 }
 
 section {
     margin: 30px 0;
 }
 
-a {
-    color: var(--link);
-}
-
-a:hover {
-    opacity: 0.75;
-}
-
-b, p, th {
-    color: var(--heading);
+#content, .buttons {
+    background-color: #111111dd;
 }
 
 h1 {
-    font-size: 1.5rem;
+    color: limegreen;
+    font-size: 1.8rem;
+}
+
+h2 {
+    color : green;
 }
 
 h3 {
-    background-color: var(--dark);
-    color: var(--heading);
-    margin: -20px;
-    padding: 20px;
+    color: limegreen;
+}
+
+h4 {
+    margin-left: 4px;
+    margin-bottom: 0;
+}
+
+a {
+    color: limegreen;
+}
+
+ul {
+    list-style-type: square;
 }
 
 hr {
     border: none;
-    border-top: 2px solid var(--dark);
-    margin: 20px 0;
-}
-
-.note {
-    color: #aaa;
-    max-width: 650px;
-}
-
-button {
-    border: 2px solid var(--dark);
-    border-radius: 5px;
-    background-color: var(--link);
-    color: var(--text);
-    cursor: pointer;
-    font-family: monospace;
-    min-width: 50px;
-    padding: 4px;
-}
-
-button:hover {
-    opacity: 0.75;
-}
-
-.week {
-    border: 2px solid var(--dark);
-    border-radius: 5px;
-    margin-bottom: 40px
-}
-
-.week, td {
-    padding: 20px;
-}
-
-.week h3:hover {
-    opacity: 0.75;
-    cursor: pointer;
+    border-top: 2px solid #222;
+    border-bottom: 2px solid #222;
+    height: 10px;
+    margin: 24px auto;
 }
 
 .week hr {
-    margin: 40px -20px;
+    margin: 40px -8px;
 }
 
-.agenda {
-    display: none;
-    padding-top: 20px;
+.note {
+    color: #888;
 }
 
 table {
-    table-layout: fixed;
-    word-wrap: break-word;
     width: 100%;
 }
 
+th {
+    background-color: #222;
+    color: limegreen;
+    padding: 8px;
+    width: 33%;
+    word-wrap: break-word;
+}
+
 td {
-    border-radius: 5px;
-    background-color: var(--dark);
+    background-color: #555;
+    color: honeydew;
+    min-height: 50px;
+    padding: 14px 8px;
+    word-wrap: break-word;
 }
 
 .noclass {
-    background-color: var(--gray);
+    background-color: #333;
 }
 
 .due {
-    border: 2px solid var(--accent);
+    border: 2px solid green;
     border-radius: 5px;
     padding: 2px;
 }
 
-.textDiv {
+div {
+    padding: 8px;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+button {
+    background-color: limegreen;
+    border: #222;
+    min-width: 50px;
+    min-height: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+.heading {
+    cursor: pointer;
+    margin: 0 auto;
+    padding: 8px;
+    background-color: #444;
+}
+
+.heading:hover {
+    background-color: #333;
+}
+
+.data {
+    background-color: #333;
     display: none;
+    margin-top: 0;
+    opacity: 0.65;
+}
+
+img {
+    float: right;
+    opacity: 0.2;
+    max-width: 200px;
+    width: 30%;
 }
