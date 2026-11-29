@@ -64,7 +64,7 @@
         <p>
             You can use the <b>Inspect</b> feature in Firefox or Google Chrome to see the HTML that defines this webpage.
         </p>
-        <!-- Are you inspecting this page right now?! Nice. (TODO - make this cuter) -->
+        <!-- Are you inspecting this page right now?! Nice. -->
         <br>
         <p>
             HTML is structured using <b>elements</b>. HTML elements are defined by <b>tags</b> that look like this:
@@ -126,39 +126,68 @@
         </p>
     </div>
     <div class="content">
+        <h1>SEO</h1>
+        <p>
+            SEO stands for <b>Search Engine Optimization</b>, and refers to ways of increasing the likelihood that your webpage will appear in the results for relevant searh engine (Google, Ecosia, Bing, etc.) searches. Search engines parse the HTML of webpages for key words, looking in the <code>title</code>, header (<code>h1</code> – <code>h6</code>) tags and the <code>img</code> <code>alt</code> text. You can also directly provide these key words by adding a <code>description</code> for your page (and naming yourself as the author, while you're at it).
+        </p>
+        <p>
+            Add the following <code>meta</code> tags in the <code>&lt;head>&lt;/head></code> of you HTML document, filling in your own information as necessary. It is best practice to keep the description under 105 characters:
+        </p>
+        <div class="codeblock">
+            &lt;head><br>
+            &nbsp; ...<br>
+            &nbsp; &lt;meta name="description" content="Tutorial for refining details of HTML webpages"><br>
+            &nbsp; &lt;meta name="author" content="AnneMarie Torresen">
+            &nbsp; ...<br>
+            &lt;/head>
+        </div>
+        <p>
+            Also, if you <em>don't</em> want your page to appear in search engine results, you can include the following in your HTML <code>&lt;head>&lt;/head></code>:
+        </p>
+        <div class="codeblock">
+            &lt;head><br>
+            &nbsp; ...<br>
+            &nbsp; &lt;meta name="robots" content="noindex"><br>
+            &nbsp; ...<br>
+            &lt;/head>
+        </div>
+    </div>
+    <div class="content">
         <h1>Code Hygeine</h1>
-        <ul>
-            <li>
-                To add a <b>code comment</b> that will appear in your .html file but not on your webpage, surround text with <code>&lt;!--</code> and <code>--></code>
-                <div class="codeblock comment">
-                    &lt;!-- this is a comment --><br>
-                    &lt;!-- use comments to keep track of what your code is doing -->
-                </div>
-                <ul>
-                    <li>
-                        Each coding language has its own syntax for indicating a comment. In VS Code, you can comment out a line of code using the <b>Cmd+/</b> or <b>Ctrl+/</b> keyboard shortcut.
-                    </li>
-                </ul>
-            </li>
-            <li>
-                Even though it won't affect how your webpage renders, it is best practice to use <b>consistent whitespace</b> (spaces, tabs, and line breaks) throughout your code files. For example, keep the opening and closing tags of an element at the same indentation level and indent tags nested inside others:
-                <div class="codeblock">
-                    &lt;table><br>
-                        &nbsp; &nbsp; &lt;tr>&nbsp; <span class="comment">&lt;!-- 1 tab in --></span><br>
-                            &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --></span> &lt;/td><br>
-                            &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --></span> &lt;/td><br>
-                        &nbsp; &nbsp; &lt;/tr><br>
-                        &nbsp; &nbsp; &lt;tr>&nbsp; <span class="comment">&lt;!-- 1 tab in --></span><br>
-                            &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --></span> &lt;/td><br>
-                            &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --></span> &lt;/td><br>
-                        &nbsp; &nbsp; &lt;/tr><br>
-                    &lt;/table>
-                </div>
-            </li>
-            <li>
-                Cleanly formatted code with plenty of comments is easier to read -- you will thank yourself in the long run.
-            </li>
-        </ul>
+        <h2>comments</h2>
+        <p>
+            To add a code comment that will appear in your <code>.html</code> file but not on your webpage, surround text with <code>&lt;!--</code> and <code>--&gt;</code>
+            <div class="codeblock comment">
+                &lt;!-- this is a comment in HTML --&gt;<br>
+                &lt;!-- use comments to keep track of what your code is doing --&gt;
+            </div>
+         </p>
+        <p>
+            Each coding language has its own syntax for indicating a comment. In VS Code, you can comment out a line of code using the <b>Cmd+/</b> or <b>Ctrl+/</b> keyboard shortcut.
+        </p>
+       
+        <h2>whitespace</h2>
+        <p>
+            Even though it won't affect how your webpage renders, it is best practice to use <b>consistent whitespace</b> (spaces, tabs, and line breaks) throughout your code files.
+        </p>
+        <p>    
+            For example, keep the opening and closing tags of an element at the same indentation level and indent tags nested inside others (this can help you avoid <a href="https://en.wikipedia.org/wiki/Tag_soup">tag soup</a>):
+            <div class="codeblock">
+                &lt;table><br>
+                    &nbsp; &nbsp; &lt;tr>&nbsp; <span class="comment">&lt;!-- 1 tab in --&gt;</span><br>
+                        &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --&gt;</span> &lt;/td><br>
+                        &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --&gt;</span> &lt;/td><br>
+                    &nbsp; &nbsp; &lt;/tr><br>
+                    &nbsp; &nbsp; &lt;tr>&nbsp; <span class="comment">&lt;!-- 1 tab in --&gt;</span><br>
+                        &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --&gt;</span> &lt;/td><br>
+                        &nbsp; &nbsp; &nbsp; &nbsp; &lt;td>&nbsp;<span class="comment">&lt;!-- 2 tabs in --&gt;/span> &lt;/td><br>
+                    &nbsp; &nbsp; &lt;/tr><br>
+                &lt;/table>
+            </div>
+        </p>
+        <p>
+            Cleanly formatted code with plenty of comments is easier to read -- you will thank yourself in the long run.
+        </p>
     </div>
     <script src="script.js"></script>
 </body>
