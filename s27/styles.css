@@ -94,3 +94,11 @@ button:hover {
 .textDiv {
     display: none;
 }
+
+.banner {
+    width: 100%;
+    margin: -10px;
+    background-color: yellow;
+    color: black;
+    text-align: center;
+}
