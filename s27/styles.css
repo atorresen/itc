@@ -42,7 +42,7 @@ h3 {
     background-color: var(--dark);
     color: var(--heading);
     margin: -20px;
-    padding: 20px;
+    padding: 15px;
 }
 
 hr {
@@ -93,12 +93,4 @@ button:hover {
 
 .textDiv {
     display: none;
-}
-
-.banner {
-    width: 100%;
-    margin: -10px;
-    background-color: yellow;
-    color: black;
-    text-align: center;
 }
