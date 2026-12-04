@@ -29,13 +29,13 @@ h2 {
     color : green;
 }
 
-h3 {
+h3, .names {
     color: limegreen;
 }
 
 h4 {
-    margin-left: 4px;
-    margin-bottom: 0;
+    margin: 4px 0;
+    padding-top: 10px;
 }
 
 a {
@@ -55,7 +55,7 @@ hr {
 }
 
 .week hr {
-    margin: 40px -8px;
+    margin: 24px -8px;
 }
 
 .note {
@@ -128,7 +128,6 @@ button:hover {
 .data {
     background-color: #333;
     display: none;
-    margin-top: 0;
     opacity: 0.65;
 }
 

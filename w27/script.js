@@ -56,10 +56,10 @@ function button(id, bool) {
     }
 }
 
-function collapse(id, forceQ) {
+function c(id, force) {
     let data = document.getElementById(id);
     let disp = data.style.display;
-    if (forceQ) {
+    if (force) {
         data.style.display = "block"
     } else if (jsQ) {
         if (disp == "block") {
@@ -116,4 +116,9 @@ function randomString() {
 function randomColor() {
     let colors = ["green", "limegreen", "lime", "darkgreen", "darkslategray"];
     return colors[Math.floor(Math.random() * colors.length)]
+}
+
+function randomOrder(array) {
+    let res = array.sort(function(a, b) {return 0.5 - Math.random()});
+    document.getElementById('critOrder').innerText = res.join(", ");
 }

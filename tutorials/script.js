@@ -8,7 +8,8 @@ home.innerText = "home";
 
 nav.appendChild(home);
 
-let tutorials = ["html", "css", "files", "github", "p5.js", "logic", "loops", "javascript", "bootstrap", "details"];
+// let tutorials = ["html", "css", "files", "details", "github", "p5.js", "logic", "loops", "javascript", "bootstrap", "api"];
+let tutorials = ["html", "css", "files", "details", "github", "p5.js", "logic", "loops", "javascript", "api"];
 let links = [];
 
 for ( let i = 0; i < tutorials.length; i++ ) {
