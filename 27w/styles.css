@@ -1,6 +1,6 @@
 body {
     background-color: #111;
-    color: antiquewhite;
+    color: gray;
     font-family: monospace;
     font-size: 1rem;
     margin: 0 auto;
@@ -26,11 +26,11 @@ h1 {
 }
 
 h2 {
-    color : green;
+    color : lightgray;
 }
 
 h3, .names {
-    color: limegreen;
+    color: greenyellow;
 }
 
 h4 {
@@ -40,6 +40,14 @@ h4 {
 
 a {
     color: limegreen;
+}
+
+b {
+    color: greenyellow;
+}
+
+.videoLink {
+    color: greenyellow;
 }
 
 ul {
@@ -87,7 +95,7 @@ td {
 }
 
 .due {
-    border: 2px solid green;
+    border: 2px solid greenyellow;
     border-radius: 5px;
     padding: 2px;
 }
