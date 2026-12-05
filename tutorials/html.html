@@ -31,7 +31,7 @@
                     &lt;head><br>
                     &nbsp &nbsp &lt;meta charset="UTF-8"><br>
                     &nbsp &nbsp &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"><br>
-                    &nbsp &nbsp &lt;title>Document</title><br>
+                    &nbsp &nbsp &lt;title>Document&lt;/title><br>
                     &lt;/head><br>
                     &lt;body><br>
                     <br>    
@@ -61,11 +61,8 @@
         <p>
             HTML stands for <b>HyperText Markup Language</b>. HTML defines the content and structure of a webpage.
         </p>
-        <p>
-            You can use the <b>Inspect</b> feature in Firefox or Google Chrome to see the HTML that defines this webpage.
-        </p>
-        <!-- Are you inspecting this page right now?! Nice. -->
-        <br>
+        <img class="standard" src="images/html_syntax.png" alt="A diagram showing the components of an HTML element: opening tag, content, and closing tag">
+        <cite><a href="https://www.freecodecamp.org/news/html-basics-for-beginners/">(Image Source)</a></cite>
         <p>
             HTML is structured using <b>elements</b>. HTML elements are defined by <b>tags</b> that look like this:
             <div class="codeblock">
@@ -86,6 +83,10 @@
             There are <a href="https://iamwillwang.com/every-html-element">many more ☺</a>
         </p>
         <br>
+        <p>
+            You can right-click and use the <b>Inspect</b> feature in Firefox or Google Chrome to see the HTML behind a webpage.
+        </p>
+        <!-- Are you inspecting this page right now?! Nice. -->
         <br>
         <p>Here are some examples of simple HTML webpages: 
             <ul>
@@ -115,7 +116,7 @@
                 Search online to discover tags you can use. W3Schools has <a href="https://www.w3schools.com/html/html_basic.asp">HTML Basic Examples</a> that might be a good starting point.
             </li>
             <li>
-                And you can always ask a classmate -- there is lots of brainpower in this classroom!
+                You can always ask a classmate -- there is lots of brainpower in this classroom!
             </li>
             <li>
                 You can also ask AnneMarie -- there is less brainpower in her, but it is sometimes still worth a try. Plus it's her job.
@@ -125,33 +126,7 @@
             For now, just add content. We will talk about style when we learn about CSS.
         </p>
     </div>
-    <div class="content">
-        <h1>SEO</h1>
-        <p>
-            SEO stands for <b>Search Engine Optimization</b>, and refers to ways of increasing the likelihood that your webpage will appear in the results for relevant searh engine (Google, Ecosia, Bing, etc.) searches. Search engines parse the HTML of webpages for key words, looking in the <code>title</code>, header (<code>h1</code> – <code>h6</code>) tags and the <code>img</code> <code>alt</code> text. You can also directly provide these key words by adding a <code>description</code> for your page (and naming yourself as the author, while you're at it).
-        </p>
-        <p>
-            Add the following <code>meta</code> tags in the <code>&lt;head>&lt;/head></code> of you HTML document, filling in your own information as necessary. It is best practice to keep the description under 105 characters:
-        </p>
-        <div class="codeblock">
-            &lt;head><br>
-            &nbsp; ...<br>
-            &nbsp; &lt;meta name="description" content="Tutorial for refining details of HTML webpages"><br>
-            &nbsp; &lt;meta name="author" content="AnneMarie Torresen">
-            &nbsp; ...<br>
-            &lt;/head>
-        </div>
-        <p>
-            Also, if you <em>don't</em> want your page to appear in search engine results, you can include the following in your HTML <code>&lt;head>&lt;/head></code>:
-        </p>
-        <div class="codeblock">
-            &lt;head><br>
-            &nbsp; ...<br>
-            &nbsp; &lt;meta name="robots" content="noindex"><br>
-            &nbsp; ...<br>
-            &lt;/head>
-        </div>
-    </div>
+    
     <div class="content">
         <h1>Code Hygeine</h1>
         <h2>comments</h2>

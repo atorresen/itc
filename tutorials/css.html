@@ -11,7 +11,7 @@
     <div class="content">
         <h1>Adding CSS to HTML</h1>
         <p>
-            It is best practice to create a separate document for your CSS code. Here is how to get started:
+            It is best practice to create a separate document for your CSS styles. Here is how to get started:
         </p>
         <ol>
             <li>
@@ -44,15 +44,17 @@
     </div>
     <div class="content">
         <h1>Basics of CSS</h1>
+        <img class="medium" src="images/css_syntax.png" alt="A diagram showing the components of a CSS style declaration: ruleset, selector, declaration block, properties, and values">
+        <cite><a href="https://kory-s.github.io/Udacity_FEND_Notes/pages/css_notes.html">(Image Source)</a></cite>
         <p>
             CSS stands for <b>Cascading Style Sheets</b>. CSS defines the styling for webpages written in HTML.
         </p>
         <p>
-            You can add CSS styles to HTML elements according to their <b>tag</b>, or to a selection of HTML elements by defining a <b>class</b>.
+            You can add styles to HTML elements according to their <b>tag</b>, or to a selection of HTML elements by defining a <b>class</b>.
         </p>
         <h2>tag</h2>
         <p>
-            To define a CSS style for all elements of a certain tag type, write the tag name (in CSS syntax, this is called the <b>selector</b>), then, inside curly brackets, the CSS styles separated by semi-colons, as follows:
+            To define a CSS style for all elements of a certain tag, write the tag name (in CSS syntax, this is called the <b>selector</b>), then, inside curly brackets, write the CSS styles separated by semi-colons, as follows:
             <div class="codeblock">
                 <span class="comment">/* comments in CSS look like this */</span><br>
                 <span class="comment">/* the following CSS makes all h1 elements purple with a monospace font */</span><br>
@@ -181,6 +183,7 @@
              <a href="https://www.w3schools.com/colors/colors_hexadecimal.asp">HEX codes</a>, 
              <a href="https://www.w3schools.com/css/css_colors_rgb.asp">RGB numbers</a>, or <a href="https://www.w3schools.com/colors/colors_names.asp">HTML color names</a>.
         </p>
+
         <h2>font</h2>
         <p>
             There are a few <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family">built-in font styles</a> that you can access via the font-family property (the browser contains defaults for these styles, so they will load quickly).
@@ -191,6 +194,7 @@
         <p>
             <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font ">Here is documentation</a> for all of the CSS font properties.
         </p>
+
         <h2>spacing</h2>
         <p>
             Create spacing around HTML elements using <a href="https://www.geeksforgeeks.org/css/css-padding-vs-margin/"><b>margin</b> or <b>padding</b></a>: margin adds space around the outside of the border of an HTML element, and padding adds space around the content of an HTML element (still within the border).
@@ -198,6 +202,7 @@
         <p>
             The relationship between margin, padding, content, and borders is called the "CSS box model" -- <a href="https://www.geeksforgeeks.org/css/css-box-model/">here is more documentation</a>.
         </p>
+
         <h2>positioning</h2>
         <div class="flexImg">
             <p>
@@ -208,10 +213,12 @@
             </p>
             <img src="images/gru_css_meme.png" alt="Meme of Gru from Despicable Me learning to make a website, add HTML, add CSS, and then see the positioning get all messed up" class="medium">
         </div>
+
         <h2>variables</h2>
         <p>
             To avoid duplicating code (and so, e.g., you can update a color in just one place instead of re-type every instance in your file), you can use <a href="https://dev.to/aivo/root-variables-in-css-use-it-3ik5 ">root variables</a>.
         </p>
+        
         <h2>inheritance</h2>
         <p>
             The "cascading" part of "Cascading Style Sheets" refers to the way that styles are inherited between selectors. Read more <a href="http://web.simmons.edu/~grabiner/comm244/weekfour/css-concepts.html">here</a> if you're interested in really optimizing your CSS code.

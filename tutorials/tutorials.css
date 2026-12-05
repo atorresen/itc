@@ -75,6 +75,11 @@ h2 {
     margin-top: 40px;
 }
 
+cite a {
+    font-size: small;
+    color: var(--headerLink);
+}
+
 ul {
     list-style-type: square;
 }
@@ -98,7 +103,6 @@ li {
     max-width: 900px;
     margin: 50px auto !important; /* prioritize centering when .content is paired with .codeblock */
     padding: 30px;
-    border: 2px solid var(--headerText);
 }
 
 code {
